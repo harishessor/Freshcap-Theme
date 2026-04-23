@@ -1,0 +1,2 @@
+# Freshcap Theme
+
